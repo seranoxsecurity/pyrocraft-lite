@@ -3,6 +3,12 @@
 An unofficial fix for **PyroCraft — Fireworks & Explosives**
 (by SmartStreamLabs, Minecraft 1.21.1, NeoForge, v2.119.6).
 
+## Tested on
+- **Windows:** Fix_PyroCraft.bat, Windows PC, CurseForge app, Minecraft 1.21.1, NeoForge. The game starts with no hang.
+- **Linux:** pyrocraft-lite-linux-64.sh, Debian, Prism Launcher, Minecraft 1.21.1, NeoForge, AMD RX 6900 XT. The game starts with no "Unable to fit" errors.
+
+Each script has been verified on one Windows and one Linux PC. If it fails on yours, please open an issue with your OS, launcher and `latest.log`.
+
 ## The problem
 PyroCraft ships many 1024x1024 and 2048x2048 block textures. Together they push the
 game's block texture atlas to 32768x16384, which is more than GPUs with a
